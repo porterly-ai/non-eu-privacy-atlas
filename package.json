@@ -1,0 +1,35 @@
+{
+  "name": "@porterly/non-eu-privacy-atlas",
+  "version": "0.1.0",
+  "description": "Machine-readable non-EU privacy representation, portal registration, and cross-border compliance dataset + read-only MCP server for foreign SaaS teams.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://porterly.ai/atlas/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/porterly-ai/non-eu-privacy-atlas.git"
+  },
+  "bin": {
+    "porterly-atlas-mcp": "./mcp/server.mjs"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.mjs",
+    "test": "node --test test/atlas.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "privacy",
+    "pdpl",
+    "egypt-pdpl",
+    "saudi-pdpl",
+    "thailand-pdpa",
+    "vietnam-pdpl",
+    "data-protection",
+    "compliance",
+    "saas",
+    "mcp",
+    "mcp-server"
+  ]
+}
