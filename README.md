@@ -1,24 +1,25 @@
-# Non-EU Privacy Compliance Atlas (2026)
+# Porterly Non-EU Privacy Compliance Atlas (2026)
 
-Machine-readable operational dataset, country briefs, and a zero-dependency **Model Context Protocol (MCP)** server covering **12 non-EU jurisdictions** where foreign SaaS companies and developer tools hit local representation, government portal registration, DPO, or cross-border filing walls.
+Open-source operational dataset, country briefs, and zero-dependency **Model Context Protocol (MCP)** server maintained by **[Porterly](https://porterly.ai/)** (operated by [Vitko, Inc.](https://vitko.inc)), covering non-EU jurisdictions where foreign SaaS companies and developer tools hit local privacy representative, government portal registration, DPO, or cross-border filing walls.
 
+- **Prelaunch waitlist (31 non-EU markets):** [porterly.ai/global-representative-services/](https://porterly.ai/global-representative-services/)
 - **Interactive visual map:** [porterly.ai/atlas/](https://porterly.ai/atlas/)
-- **Operational guides:** [porterly.ai/guides/](https://porterly.ai/guides/)
-- **Maintained by:** [Porterly](https://porterly.ai/) (operated by [Vitko, Inc.](https://vitko.inc))
+- **Operational guides (25 briefs):** [porterly.ai/guides/](https://porterly.ai/guides/)
+- **146-jurisdiction privacy + digital tax friction benchmark:** [RegBench (`regbench.dev`)](https://regbench.dev/)
 
-> **Not legal advice.** Every entry in this repository is an operational reference as of December 27, 2026. Verify official local statutory texts and current regulator instructions with qualified local counsel before filing. Porterly is currently in prelaunch waitlist intake (no live filings, statutory appointments, or published pricing yet).
+> **Not legal advice.** Every entry in this repository is an operational reference as of December 28, 2026. Verify official local statutory texts and current regulator instructions with qualified local counsel before filing. Porterly is currently in prelaunch waitlist intake across 31 non-EU markets (no live filings, statutory appointments, or published pricing yet).
 
-## Why this repo exists
+## Why Porterly maintains this atlas
 
-Most EU GDPR Article 27 representative platforms (Prighter, DataRep, EDPO) stop at Europe (plus Türkiye for Prighter). When a foreign software team tries to enable billing or onboard customers in **Egypt**, **Saudi Arabia**, **Thailand**, **Vietnam**, or **Indonesia**, they run into local government portals (such as Egypt's Digital Egypt National ID wall or Saudi MOFA verification), pre-approval licenses, 60-day dossier clocks, or unlimited-liability representative rules with no transparent self-serve path.
+Most EU GDPR Article 27 representative platforms (Prighter, DataRep, EDPO) stop at Europe (plus Türkiye for Prighter). When a foreign software team tries to enable billing or onboard customers in **Egypt**, **Saudi Arabia**, **Thailand**, **Vietnam**, **Indonesia**, or other non-EU markets, they run into local government portals (such as Egypt's Digital Egypt National ID wall or Saudi MOFA verification), pre-approval licenses, 60-day dossier clocks, or unlimited-liability representative rules with no transparent self-serve path.
 
-This repository keeps the verified facts in one open, auditable place so both human founders and AI coding/research agents can inspect them directly.
+Porterly ([porterly.ai](https://porterly.ai/)) is building a prelaunch waitlist and vetted local-partner intake across 31 non-EU markets to coordinate local representation, registrations, and DPO support through one reusable company profile. This repository keeps the underlying operational facts in one open, auditable place so both human founders and AI coding/research agents can inspect them directly.
 
 ## 12 Tracked Non-EU Jurisdictions (2026)
 
 | Country | Statute | Local representative | Core portal / filing bottleneck | Self-serve today | Deep guide |
 | --- | --- | --- | --- | --- | --- |
-| **Egypt** ([EG](markets/EG.md)) | Law 151/2020 & Exec. Regs 816/2025 | Mandatory (PDPC-approved) | Digital Egypt PDPC portal + licenses & transfer permits (grace period ended Oct 31, 2026) | None (Cairo law firms) | [Egypt PDPL](https://porterly.ai/guides/egypt-pdpl-foreign-saas/) · [Launch checklist](https://porterly.ai/guides/launching-saas-in-egypt/) |
+| **Egypt** ([EG](markets/EG.md)) | Law 151/2020 & Exec. Regs 816/2025 | Mandatory (PDPC-approved) | Digital Egypt PDPC portal + licenses & transfer permits (grace period ended Nov 1, 2026) | None (Cairo law firms; Porterly waitlist) | [Egypt PDPL](https://porterly.ai/guides/egypt-pdpl-foreign-saas/) · [Launch checklist](https://porterly.ai/guides/launching-saas-in-egypt/) |
 | **Saudi Arabia** ([SA](markets/SA.md)) | Saudi PDPL & SDAIA Rules | Authorized person for portal (draft expansion) | SDAIA external-entity portal (Oct 2026) + MOFA corporate verification | None (regional counsel) | [Saudi PDPL](https://porterly.ai/guides/saudi-pdpl-foreign-controller-registration/) |
 | **Thailand** ([TH](markets/TH.md)) | PDPA B.E. 2562 §37(5) | Mandatory in writing (unless §38 exempt) | Written appointment without limitation of liability + DPO review | Kooru ($4,190/yr+); Prighter planned | [Thailand PDPA](https://porterly.ai/guides/thailand-pdpa-local-representative/) |
 | **UAE** ([AE](markets/AE.md)) | Federal Decree-Law 45/2021 vs. DIFC/ADGM | No standalone federal rep mandate | Multi-regime scope review (Federal vs. DIFC vs. ADGM) + Art. 10 DPO / Art. 22-23 transfers | Advisory-only | [UAE PDPL](https://porterly.ai/guides/uae-pdpl-foreign-saas/) |
