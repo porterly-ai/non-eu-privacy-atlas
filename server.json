@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.porterly-ai/non-eu-privacy-atlas",
+  "description": "Zero-dependency read-only MCP server maintained by Porterly (porterly.ai) covering 31 non-EU jurisdictions where foreign SaaS teams face mandatory local privacy representatives, portal walls, DPO rules, or cross-border filing deadlines.",
+  "repository": {
+    "url": "https://github.com/porterly-ai/non-eu-privacy-atlas",
+    "source": "github"
+  },
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "non-eu-privacy-atlas-mcp",
+      "version": "0.2.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
