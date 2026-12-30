@@ -1,12 +1,12 @@
 # Kenya (KE) — Non-EU Privacy Compliance Brief (2026)
 
-> **Not legal advice.** Operational reference last updated 2026-12-27. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
+> **Not legal advice.** Operational reference last updated 2026-12-30. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
 
 - **Region:** Africa
 - **Primary statute:** Data Protection Act, 2019 & Registration of Data Controllers and Data Processors Regulations
 - **Regulator:** [Office of the Data Protection Commissioner (ODPC)](https://www.odpc.go.ke)
 - **2026 status:** Fully enforceable.
-- **Porterly status:** Additional tracked market (prelaunch waitlist; no live filings or appointments yet)
+- **Porterly status:** Expanded Porterly waitlist market (prelaunch waitlist; no live filings or appointments yet)
 
 ## Key operational requirements
 
@@ -26,5 +26,6 @@
 ## Links
 
 - **Full operational guide:** https://porterly.ai/guides/africa-privacy-registrations-rwanda-kenya-ghana/
-- **Interactive map view:** https://porterly.ai/atlas/#ke
-- **Porterly waitlist:** https://porterly.ai/#join
+- **RegBench friction dossier:** https://regbench.dev/countries/ke/
+- **Interactive map view:** https://porterly.ai/atlas/#KE
+- **Porterly waitlist:** https://porterly.ai/kenya/#join

@@ -12,7 +12,7 @@ test("data/jurisdictions.json is well-formed and matches generated markets/*.md"
   const data = JSON.parse(
     fs.readFileSync(path.join(ROOT, "data/jurisdictions.json"), "utf8"),
   );
-  assert.equal(data.jurisdictions.length, 12);
+  assert.equal(data.jurisdictions.length, 31);
   const codes = new Set();
   for (const j of data.jurisdictions) {
     assert.match(j.code, /^[A-Z]{2}$/);
@@ -75,7 +75,7 @@ test("MCP stdio server responds to initialize, tools/list, and all 4 tools", asy
   assert.equal(byId[2].result.tools.length, 4);
 
   const mena = JSON.parse(byId[3].result.content[0].text);
-  assert.equal(mena.count, 3);
+  assert.equal(mena.count, 5);
 
   const eg = JSON.parse(byId[4].result.content[0].text);
   assert.equal(eg.jurisdiction.code, "EG");

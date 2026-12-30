@@ -1,12 +1,12 @@
 # Rwanda (RW) — Non-EU Privacy Compliance Brief (2026)
 
-> **Not legal advice.** Operational reference last updated 2026-12-27. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
+> **Not legal advice.** Operational reference last updated 2026-12-30. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
 
 - **Region:** Africa
 - **Primary statute:** Law No. 058/2021 of 13/10/2021 relating to the Protection of Personal Data and Privacy
 - **Regulator:** [National Cyber Security Authority (NCSA)](https://dpo.gov.rw)
 - **2026 status:** Fully enforceable.
-- **Porterly status:** Additional tracked market (prelaunch waitlist; no live filings or appointments yet)
+- **Porterly status:** Expanded Porterly waitlist market (prelaunch waitlist; no live filings or appointments yet)
 
 ## Key operational requirements
 
@@ -26,5 +26,6 @@
 ## Links
 
 - **Full operational guide:** https://porterly.ai/guides/africa-privacy-registrations-rwanda-kenya-ghana/
-- **Interactive map view:** https://porterly.ai/atlas/#rw
-- **Porterly waitlist:** https://porterly.ai/#join
+- **RegBench friction dossier:** https://regbench.dev/countries/rw/
+- **Interactive map view:** https://porterly.ai/atlas/#RW
+- **Porterly waitlist:** https://porterly.ai/rwanda/#join

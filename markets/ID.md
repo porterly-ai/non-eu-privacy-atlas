@@ -1,12 +1,12 @@
 # Indonesia (ID) — Non-EU Privacy Compliance Brief (2026)
 
-> **Not legal advice.** Operational reference last updated 2026-12-27. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
+> **Not legal advice.** Operational reference last updated 2026-12-30. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
 
 - **Region:** APAC
 - **Primary statute:** Komdigi PSE (Permenkominfo 5/2020) & Personal Data Protection Law (Law No. 27 of 2022) + GR 33/2026
 - **Regulator:** [Ministry of Communication and Digital Affairs (Komdigi) & transitional PDP oversight](https://komdigi.go.id)
 - **2026 status:** Active PSE blocking enforcement; PDP Law transition ended Oct 2024; GR 33/2026 issued; PDP Agency transition ongoing through 2026/2027.
-- **Porterly status:** Additional tracked market (prelaunch waitlist; no live filings or appointments yet)
+- **Porterly status:** Expanded Porterly waitlist market (prelaunch waitlist; no live filings or appointments yet)
 
 ## Key operational requirements
 
@@ -26,5 +26,6 @@
 ## Links
 
 - **Full operational guide:** https://porterly.ai/guides/indonesia-pse-pdp-foreign-saas/
-- **Interactive map view:** https://porterly.ai/atlas/#id
-- **Porterly waitlist:** https://porterly.ai/#join
+- **RegBench friction dossier:** https://regbench.dev/countries/id/
+- **Interactive map view:** https://porterly.ai/atlas/#ID
+- **Porterly waitlist:** https://porterly.ai/indonesia/#join

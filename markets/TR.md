@@ -1,12 +1,12 @@
 # Türkiye (TR) — Non-EU Privacy Compliance Brief (2026)
 
-> **Not legal advice.** Operational reference last updated 2026-12-27. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
+> **Not legal advice.** Operational reference last updated 2026-12-30. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
 
-- **Region:** EMEA
+- **Region:** Europe
 - **Primary statute:** Personal Data Protection Law (KVKK Law No. 6698) & amended Article 9
 - **Regulator:** [Personal Data Protection Authority (KVKK)](https://www.kvkk.gov.tr)
 - **2026 status:** Fully enforceable with annual tax-revalued fine bands.
-- **Porterly status:** Additional tracked market (prelaunch waitlist; no live filings or appointments yet)
+- **Porterly status:** Expanded Porterly waitlist market (prelaunch waitlist; no live filings or appointments yet)
 
 ## Key operational requirements
 
@@ -26,5 +26,6 @@
 ## Links
 
 - **Full operational guide:** https://porterly.ai/guides/turkey-kvkk-verbis-foreign-saas/
-- **Interactive map view:** https://porterly.ai/atlas/#tr
-- **Porterly waitlist:** https://porterly.ai/#join
+- **RegBench friction dossier:** https://regbench.dev/countries/tr/
+- **Interactive map view:** https://porterly.ai/atlas/#TR
+- **Porterly waitlist:** https://porterly.ai/turkey/#join

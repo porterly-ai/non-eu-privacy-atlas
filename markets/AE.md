@@ -1,6 +1,6 @@
 # United Arab Emirates (AE) — Non-EU Privacy Compliance Brief (2026)
 
-> **Not legal advice.** Operational reference last updated 2026-12-27. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
+> **Not legal advice.** Operational reference last updated 2026-12-30. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
 
 - **Region:** MENA
 - **Primary statute:** UAE Federal PDPL (Federal Decree-Law No. 45 of 2021) vs. DIFC & ADGM free-zone laws
@@ -26,5 +26,6 @@
 ## Links
 
 - **Full operational guide:** https://porterly.ai/guides/uae-pdpl-foreign-saas/
-- **Interactive map view:** https://porterly.ai/atlas/#ae
+- **RegBench friction dossier:** https://regbench.dev/countries/ae/
+- **Interactive map view:** https://porterly.ai/atlas/#AE
 - **Porterly waitlist:** https://porterly.ai/uae/#join

@@ -1,12 +1,12 @@
 # South Korea (KR) — Non-EU Privacy Compliance Brief (2026)
 
-> **Not legal advice.** Operational reference last updated 2026-12-27. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
+> **Not legal advice.** Operational reference last updated 2026-12-30. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
 
 - **Region:** APAC
 - **Primary statute:** Personal Information Protection Act (PIPA) Article 31-2 & Enforcement Decree Article 32-3
 - **Regulator:** [Personal Information Protection Commission (PIPC)](https://www.pipc.go.kr)
 - **2026 status:** Enforceable with tightened Korean-affiliate priority rule and elevated breach penalties.
-- **Porterly status:** Additional tracked market (prelaunch waitlist; no live filings or appointments yet)
+- **Porterly status:** Expanded Porterly waitlist market (prelaunch waitlist; no live filings or appointments yet)
 
 ## Key operational requirements
 
@@ -26,5 +26,6 @@
 ## Links
 
 - **Full operational guide:** https://porterly.ai/guides/south-korea-pipa-domestic-agent/
-- **Interactive map view:** https://porterly.ai/atlas/#kr
-- **Porterly waitlist:** https://porterly.ai/#join
+- **RegBench friction dossier:** https://regbench.dev/countries/kr/
+- **Interactive map view:** https://porterly.ai/atlas/#KR
+- **Porterly waitlist:** https://porterly.ai/south-korea/#join

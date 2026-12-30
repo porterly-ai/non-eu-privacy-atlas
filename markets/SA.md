@@ -1,6 +1,6 @@
 # Saudi Arabia (SA) — Non-EU Privacy Compliance Brief (2026)
 
-> **Not legal advice.** Operational reference last updated 2026-12-27. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
+> **Not legal advice.** Operational reference last updated 2026-12-30. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
 
 - **Region:** MENA
 - **Primary statute:** Saudi Personal Data Protection Law (PDPL) & SDAIA National Register of Controllers Rules
@@ -27,5 +27,6 @@
 ## Links
 
 - **Full operational guide:** https://porterly.ai/guides/saudi-pdpl-foreign-controller-registration/
-- **Interactive map view:** https://porterly.ai/atlas/#sa
+- **RegBench friction dossier:** https://regbench.dev/countries/sa/
+- **Interactive map view:** https://porterly.ai/atlas/#SA
 - **Porterly waitlist:** https://porterly.ai/saudi-arabia/#join

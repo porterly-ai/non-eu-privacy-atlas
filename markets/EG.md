@@ -1,11 +1,11 @@
 # Egypt (EG) — Non-EU Privacy Compliance Brief (2026)
 
-> **Not legal advice.** Operational reference last updated 2026-12-27. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
+> **Not legal advice.** Operational reference last updated 2026-12-30. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
 
 - **Region:** MENA
 - **Primary statute:** Personal Data Protection Law (Law No. 151 of 2020) & Executive Regulations (Ministerial Decree No. 816 of 2025)
 - **Regulator:** [Personal Data Protection Center (PDPC)](https://pdpc.gov.eg)
-- **2026 status:** One-year compliance grace period under Decree 816/2025 ended October 31, 2026.
+- **2026 status:** One-year compliance grace period under Decree 816/2025 ended November 1, 2026.
 - **Porterly status:** Initial Porterly waitlist cohort (prelaunch waitlist; no live filings or appointments yet)
 
 ## Key operational requirements
@@ -28,5 +28,6 @@
 
 - **Full operational guide:** https://porterly.ai/guides/egypt-pdpl-foreign-saas/
 - **SaaS launch checklist (VAT + PDPL):** https://porterly.ai/guides/launching-saas-in-egypt/
-- **Interactive map view:** https://porterly.ai/atlas/#eg
+- **RegBench friction dossier:** https://regbench.dev/countries/eg/
+- **Interactive map view:** https://porterly.ai/atlas/#EG
 - **Porterly waitlist:** https://porterly.ai/egypt/#join

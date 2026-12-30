@@ -1,6 +1,6 @@
 # Thailand (TH) — Non-EU Privacy Compliance Brief (2026)
 
-> **Not legal advice.** Operational reference last updated 2026-12-27. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
+> **Not legal advice.** Operational reference last updated 2026-12-30. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
 
 - **Region:** APAC
 - **Primary statute:** Personal Data Protection Act B.E. 2562 (Thailand PDPA), Section 37(5)
@@ -26,5 +26,6 @@
 ## Links
 
 - **Full operational guide:** https://porterly.ai/guides/thailand-pdpa-local-representative/
-- **Interactive map view:** https://porterly.ai/atlas/#th
+- **RegBench friction dossier:** https://regbench.dev/countries/th/
+- **Interactive map view:** https://porterly.ai/atlas/#TH
 - **Porterly waitlist:** https://porterly.ai/thailand/#join

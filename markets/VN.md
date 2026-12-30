@@ -1,12 +1,12 @@
 # Vietnam (VN) — Non-EU Privacy Compliance Brief (2026)
 
-> **Not legal advice.** Operational reference last updated 2026-12-27. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
+> **Not legal advice.** Operational reference last updated 2026-12-30. Verify official statutory texts and regulator instructions with qualified local counsel before filing.
 
 - **Region:** APAC
 - **Primary statute:** Law on Personal Data Protection (Law No. 91/2025/QH15) & Decree No. 356/2025/ND-CP
 - **Regulator:** [Department of Cybersecurity and High-Tech Crime Prevention and Control (A05, Ministry of Public Security)](https://mps.gov.vn)
 - **2026 status:** Took effect January 1, 2026 (replacing Decree 13/2023/ND-CP).
-- **Porterly status:** Additional tracked market (prelaunch waitlist; no live filings or appointments yet)
+- **Porterly status:** Expanded Porterly waitlist market (prelaunch waitlist; no live filings or appointments yet)
 
 ## Key operational requirements
 
@@ -26,5 +26,6 @@
 ## Links
 
 - **Full operational guide:** https://porterly.ai/guides/vietnam-pdpl-foreign-saas/
-- **Interactive map view:** https://porterly.ai/atlas/#vn
-- **Porterly waitlist:** https://porterly.ai/#join
+- **RegBench friction dossier:** https://regbench.dev/countries/vn/
+- **Interactive map view:** https://porterly.ai/atlas/#VN
+- **Porterly waitlist:** https://porterly.ai/vietnam/#join

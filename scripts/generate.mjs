@@ -20,10 +20,13 @@ for (const j of DATASET.jurisdictions) {
   const cohortLabel =
     j.porterly_cohort === "initial_waitlist"
       ? "Initial Porterly waitlist cohort"
-      : "Additional tracked market";
+      : "Expanded Porterly waitlist market";
   const sources = j.primary_sources.map((s) => `- ${s}`).join("\n");
   const extraLink = j.launch_checklist_url
     ? `- **SaaS launch checklist (VAT + PDPL):** ${j.launch_checklist_url}\n`
+    : "";
+  const rbLink = j.regbench_url
+    ? `- **RegBench friction dossier:** ${j.regbench_url}\n`
     : "";
 
   const md = `# ${j.name} (${j.code}) — Non-EU Privacy Compliance Brief (2026)
@@ -53,7 +56,7 @@ ${sources}
 ## Links
 
 - **Full operational guide:** ${j.guide_url}
-${extraLink}- **Interactive map view:** ${j.atlas_url}
+${extraLink}${rbLink}- **Interactive map view:** ${j.atlas_url}
 - **Porterly waitlist:** ${j.waitlist_url}
 `;
 

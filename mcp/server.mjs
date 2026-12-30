@@ -3,7 +3,7 @@
  * Read-only Model Context Protocol (MCP) stdio server for the Non-EU Privacy Atlas.
  * Zero external dependencies (Node.js >= 20 stdlib only).
  *
- * Exposes verified 2026 operational reference data for 12 non-EU jurisdictions
+ * Exposes verified 2026 operational reference data for 31 non-EU jurisdictions
  * maintained by Porterly (operated by Vitko, Inc.) at https://porterly.ai/atlas/.
  * Not legal advice.
  */
@@ -19,20 +19,20 @@ const DATASET = JSON.parse(fs.readFileSync(DATA_PATH, "utf8"));
 
 const SERVER_INFO = {
   name: "porterly-non-eu-privacy-atlas",
-  version: "0.1.0",
+  version: "0.2.0",
 };
 
 const TOOLS = [
   {
     name: "list_markets",
     description:
-      "List all 12 non-EU jurisdictions tracked in the Porterly Non-EU Privacy Atlas (Egypt, Saudi Arabia, Thailand, UAE, Vietnam, Indonesia, South Korea, Turkiye, China, Rwanda, Kenya, Ghana). Optionally filter by region or whether a local representative is mandated.",
+      "List all 31 non-EU jurisdictions tracked in the Porterly Non-EU Privacy Atlas (MENA, APAC, Africa, LATAM & Caribbean, and Non-EU Europe/Eurasia). Optionally filter by region, local representative requirement, or Porterly waitlist cohort.",
     inputSchema: {
       type: "object",
       properties: {
         region: {
           type: "string",
-          enum: ["MENA", "APAC", "Africa", "EMEA"],
+          enum: ["MENA", "APAC", "Africa", "LATAM", "Europe"],
           description: "Optional region filter.",
         },
         local_rep_required: {
@@ -41,7 +41,7 @@ const TOOLS = [
         },
         porterly_cohort: {
           type: "string",
-          enum: ["initial_waitlist", "tracked"],
+          enum: ["initial_waitlist", "expanded_waitlist"],
           description: "Optional filter by Porterly waitlist cohort.",
         },
       },
@@ -51,13 +51,13 @@ const TOOLS = [
   {
     name: "check_market",
     description:
-      "Look up 2026 foreign-SaaS privacy representation, government portal/filing bottlenecks, cross-border transfer rules, DPO requirements, and existing self-serve provider status for a tracked non-EU country (by ISO code like 'EG' or name like 'Egypt' or 'Vietnam').",
+      "Look up 2026 foreign-SaaS privacy representation, government portal/filing bottlenecks, cross-border transfer rules, DPO requirements, and existing self-serve provider status for any of the 31 non-EU countries (by ISO code like 'EG', 'IN', 'EC', 'RS' or country name).",
     inputSchema: {
       type: "object",
       properties: {
         market: {
           type: "string",
-          description: "ISO 3166-1 alpha-2 code (e.g. EG, SA, TH, AE, VN, ID, KR, TR, CN, RW, KE, GH) or country name.",
+          description: "ISO 3166-1 alpha-2 code (e.g. EG, SA, TH, AE, IN, VN, ID, KR, TR, CN, EC, PE, JM, RS, AL, BA, MD, MK, ME, GE, KZ, AR, UY, MA, DZ, RW, KE, GH, CI, SN, ZM) or country name.",
         },
       },
       required: ["market"],
@@ -75,8 +75,8 @@ const TOOLS = [
           type: "array",
           items: { type: "string" },
           minItems: 2,
-          maxItems: 12,
-          description: "List of country codes or names to compare, e.g. ['EG', 'SA', 'VN', 'TH'].",
+          maxItems: 31,
+          description: "List of country codes or names to compare, e.g. ['EG', 'SA', 'VN', 'EC', 'RS'].",
         },
       },
       required: ["markets"],
@@ -114,6 +114,13 @@ function findJurisdiction(query) {
     "south korea": "kr",
     turkey: "tr",
     turkiye: "tr",
+    bosnia: "ba",
+    "bosnia and herzegovina": "ba",
+    "ivory coast": "ci",
+    "cote d'ivoire": "ci",
+    "cote divoire": "ci",
+    macedonia: "mk",
+    "north macedonia": "mk",
   };
   const target = aliases[q] || q;
   return DATASET.jurisdictions.find(

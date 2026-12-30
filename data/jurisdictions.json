@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-30",
   "maintainer": "Porterly (operated by Vitko, Inc.)",
   "atlas_url": "https://porterly.ai/atlas/",
   "disclaimer": "Operational reference only, not legal advice. Verify official local statutory texts and current regulator instructions with qualified local counsel before filing.",
@@ -18,17 +18,18 @@
       "portal_or_filing": "PDPC portal (portal.pdpc.gov.eg) authenticates through Digital Egypt (Egyptian National ID); volume-tiered processing licenses (up to 3 years) plus separate cross-border transfer permits (review up to 90 working days).",
       "cross_border_transfers": "Requires legal basis plus separate PDPC cross-border transfer permit; Article 27 sets transfer license/permit fees at 50% of the primary license/permit fee.",
       "dpo_requirement": "Registered qualified Data Protection Officer required for legal entities; shared DPO appointments require conflict segregation and explicit PDPC approval.",
-      "status_2026": "One-year compliance grace period under Decree 816/2025 ended October 31, 2026.",
+      "status_2026": "One-year compliance grace period under Decree 816/2025 ended November 1, 2026.",
       "self_serve_providers": "None today. Prighter, DataRep, and EDPO do not cover Egypt PDPL. Foreign SaaS teams currently rely on Cairo law firms on bespoke/fixed-fee engagements.",
       "guide_url": "https://porterly.ai/guides/egypt-pdpl-foreign-saas/",
       "launch_checklist_url": "https://porterly.ai/guides/launching-saas-in-egypt/",
-      "atlas_url": "https://porterly.ai/atlas/#eg",
+      "atlas_url": "https://porterly.ai/atlas/#EG",
       "waitlist_url": "https://porterly.ai/egypt/#join",
       "primary_sources": [
         "Law No. 151 of 2020 (Personal Data Protection Law)",
         "Ministerial Decree No. 816 of 2025 (Executive Regulations, Arts. 3-4, 9-12, 23-27)",
         "PDPC DPO Guidelines & legal-entity registration service instructions (pdpc.gov.eg)"
-      ]
+      ],
+      "regbench_url": "https://regbench.dev/countries/eg/"
     },
     {
       "code": "SA",
@@ -46,13 +47,14 @@
       "status_2026": "PDPL fully enforceable since Sept 2024; external-entity portal opened Oct 2026.",
       "self_serve_providers": "None today for standardized online intake/filing. Regional law firms and privacy consultancies handle bespoke advisory.",
       "guide_url": "https://porterly.ai/guides/saudi-pdpl-foreign-controller-registration/",
-      "atlas_url": "https://porterly.ai/atlas/#sa",
+      "atlas_url": "https://porterly.ai/atlas/#SA",
       "waitlist_url": "https://porterly.ai/saudi-arabia/#join",
       "primary_sources": [
         "Saudi PDPL & Implementing Regulations",
         "SDAIA National Data Governance Platform (dgp.sdaia.gov.sa)",
         "MOFA Verification Service for Non-Saudi Companies"
-      ]
+      ],
+      "regbench_url": "https://regbench.dev/countries/sa/"
     },
     {
       "code": "TH",
@@ -70,12 +72,13 @@
       "status_2026": "Fully enforceable since June 2022.",
       "self_serve_providers": "Thin/high-cost: Kooru offers a live Rep + DPO bundle starting at $4,190/year (1-49 employees); Formiti is proposal-based; DataRep refers out; Prighter lists Thailand as planned.",
       "guide_url": "https://porterly.ai/guides/thailand-pdpa-local-representative/",
-      "atlas_url": "https://porterly.ai/atlas/#th",
+      "atlas_url": "https://porterly.ai/atlas/#TH",
       "waitlist_url": "https://porterly.ai/thailand/#join",
       "primary_sources": [
         "Thailand PDPA B.E. 2562 (Sections 5, 28-29, 37(5), 38, 39, 41, 88)",
         "PDPC sub-regulations on DPO large-scale thresholds and cross-border transfers"
-      ]
+      ],
+      "regbench_url": "https://regbench.dev/countries/th/"
     },
     {
       "code": "AE",
@@ -93,18 +96,19 @@
       "status_2026": "Active; federal executive regulations evolving while DIFC and ADGM operate independent mature regimes.",
       "self_serve_providers": "Advisory-only; local/regional privacy counsel handles regime classification and transfer reviews.",
       "guide_url": "https://porterly.ai/guides/uae-pdpl-foreign-saas/",
-      "atlas_url": "https://porterly.ai/atlas/#ae",
+      "atlas_url": "https://porterly.ai/atlas/#AE",
       "waitlist_url": "https://porterly.ai/uae/#join",
       "primary_sources": [
         "UAE Federal Decree-Law No. 45 of 2021 (Arts. 2, 10, 22-23)",
         "DIFC Data Protection Law No. 5 of 2020 & ADGM Data Protection Regulations 2021"
-      ]
+      ],
+      "regbench_url": "https://regbench.dev/countries/ae/"
     },
     {
       "code": "VN",
       "name": "Vietnam",
       "region": "APAC",
-      "porterly_cohort": "tracked",
+      "porterly_cohort": "expanded_waitlist",
       "statute": "Law on Personal Data Protection (Law No. 91/2025/QH15) & Decree No. 356/2025/ND-CP",
       "regulator": "Department of Cybersecurity and High-Tech Crime Prevention and Control (A05, Ministry of Public Security)",
       "regulator_url": "https://mps.gov.vn",
@@ -116,18 +120,19 @@
       "status_2026": "Took effect January 1, 2026 (replacing Decree 13/2023/ND-CP).",
       "self_serve_providers": "None today. European representative platforms do not cover A05 dossier submissions; foreign SaaS teams engage Vietnamese law firms or local compliance practices.",
       "guide_url": "https://porterly.ai/guides/vietnam-pdpl-foreign-saas/",
-      "atlas_url": "https://porterly.ai/atlas/#vn",
-      "waitlist_url": "https://porterly.ai/#join",
+      "atlas_url": "https://porterly.ai/atlas/#VN",
+      "waitlist_url": "https://porterly.ai/vietnam/#join",
       "primary_sources": [
         "Law No. 91/2025/QH15 (Law on Personal Data Protection)",
         "Decree No. 356/2025/ND-CP (replacing Decree 13/2023/ND-CP)"
-      ]
+      ],
+      "regbench_url": "https://regbench.dev/countries/vn/"
     },
     {
       "code": "ID",
       "name": "Indonesia",
       "region": "APAC",
-      "porterly_cohort": "tracked",
+      "porterly_cohort": "expanded_waitlist",
       "statute": "Komdigi PSE (Permenkominfo 5/2020) & Personal Data Protection Law (Law No. 27 of 2022) + GR 33/2026",
       "regulator": "Ministry of Communication and Digital Affairs (Komdigi) & transitional PDP oversight",
       "regulator_url": "https://komdigi.go.id",
@@ -139,18 +144,19 @@
       "status_2026": "Active PSE blocking enforcement; PDP Law transition ended Oct 2024; GR 33/2026 issued; PDP Agency transition ongoing through 2026/2027.",
       "self_serve_providers": "None today. Jakarta corporate-services or tech-law counsel handles foreign OSS PSE filings and local PIC coordination.",
       "guide_url": "https://porterly.ai/guides/indonesia-pse-pdp-foreign-saas/",
-      "atlas_url": "https://porterly.ai/atlas/#id",
-      "waitlist_url": "https://porterly.ai/#join",
+      "atlas_url": "https://porterly.ai/atlas/#ID",
+      "waitlist_url": "https://porterly.ai/indonesia/#join",
       "primary_sources": [
         "Permenkominfo No. 5 of 2020 and amendments (Private-Scope PSE via OSS)",
         "Law No. 27 of 2022 (Personal Data Protection Law) & Government Regulation No. 33 of 2026"
-      ]
+      ],
+      "regbench_url": "https://regbench.dev/countries/id/"
     },
     {
       "code": "KR",
       "name": "South Korea",
       "region": "APAC",
-      "porterly_cohort": "tracked",
+      "porterly_cohort": "expanded_waitlist",
       "statute": "Personal Information Protection Act (PIPA) Article 31-2 & Enforcement Decree Article 32-3",
       "regulator": "Personal Information Protection Commission (PIPC)",
       "regulator_url": "https://www.pipc.go.kr",
@@ -162,18 +168,19 @@
       "status_2026": "Enforceable with tightened Korean-affiliate priority rule and elevated breach penalties.",
       "self_serve_providers": "Prighter lists South Korea as planned. Qualifying enterprises without a Korean affiliate retain Seoul law firms or dedicated Korean domestic-agent providers.",
       "guide_url": "https://porterly.ai/guides/south-korea-pipa-domestic-agent/",
-      "atlas_url": "https://porterly.ai/atlas/#kr",
-      "waitlist_url": "https://porterly.ai/#join",
+      "atlas_url": "https://porterly.ai/atlas/#KR",
+      "waitlist_url": "https://porterly.ai/south-korea/#join",
       "primary_sources": [
         "PIPA Article 31-2 & Enforcement Decree Article 32-3",
         "PIPC guidance on overseas data controllers and cross-border transfers"
-      ]
+      ],
+      "regbench_url": "https://regbench.dev/countries/kr/"
     },
     {
       "code": "TR",
       "name": "Türkiye",
-      "region": "EMEA",
-      "porterly_cohort": "tracked",
+      "region": "Europe",
+      "porterly_cohort": "expanded_waitlist",
       "statute": "Personal Data Protection Law (KVKK Law No. 6698) & amended Article 9",
       "regulator": "Personal Data Protection Authority (KVKK)",
       "regulator_url": "https://www.kvkk.gov.tr",
@@ -185,18 +192,19 @@
       "status_2026": "Fully enforceable with annual tax-revalued fine bands.",
       "self_serve_providers": "Live self-serve coverage exists today via Prighter TR, alongside Turkish law firms and compliance consultancies.",
       "guide_url": "https://porterly.ai/guides/turkey-kvkk-verbis-foreign-saas/",
-      "atlas_url": "https://porterly.ai/atlas/#tr",
-      "waitlist_url": "https://porterly.ai/#join",
+      "atlas_url": "https://porterly.ai/atlas/#TR",
+      "waitlist_url": "https://porterly.ai/turkey/#join",
       "primary_sources": [
         "Law No. 6698 on the Protection of Personal Data (KVKK) & amended Article 9",
         "Official Gazette 2026 KVKK Administrative Fine Revaluation Schedule"
-      ]
+      ],
+      "regbench_url": "https://regbench.dev/countries/tr/"
     },
     {
       "code": "CN",
       "name": "China",
       "region": "APAC",
-      "porterly_cohort": "tracked",
+      "porterly_cohort": "expanded_waitlist",
       "statute": "Personal Information Protection Law (PIPL) Articles 38 & 53 + CAC Cross-Border Flow Provisions",
       "regulator": "Cyberspace Administration of China (CAC)",
       "regulator_url": "https://www.cac.gov.cn",
@@ -208,18 +216,19 @@
       "status_2026": "Fully enforceable; streamlined <100k non-sensitive exemption active.",
       "self_serve_providers": "None today. Prighter lists China as planned due to high regulatory liability; PRC privacy counsel handles filings.",
       "guide_url": "https://porterly.ai/guides/china-pipl-article-53-representative/",
-      "atlas_url": "https://porterly.ai/atlas/#cn",
-      "waitlist_url": "https://porterly.ai/#join",
+      "atlas_url": "https://porterly.ai/atlas/#CN",
+      "waitlist_url": "https://porterly.ai/china/#join",
       "primary_sources": [
         "Personal Information Protection Law of the PRC (Arts. 3, 38, 53)",
         "CAC Provisions on Promoting and Regulating Data Cross-Border Flows"
-      ]
+      ],
+      "regbench_url": "https://regbench.dev/countries/cn/"
     },
     {
       "code": "RW",
       "name": "Rwanda",
       "region": "Africa",
-      "porterly_cohort": "tracked",
+      "porterly_cohort": "expanded_waitlist",
       "statute": "Law No. 058/2021 of 13/10/2021 relating to the Protection of Personal Data and Privacy",
       "regulator": "National Cyber Security Authority (NCSA)",
       "regulator_url": "https://dpo.gov.rw",
@@ -231,18 +240,19 @@
       "status_2026": "Fully enforceable.",
       "self_serve_providers": "None today; local Rwandan legal counsel handles registration and storage authorization filings.",
       "guide_url": "https://porterly.ai/guides/africa-privacy-registrations-rwanda-kenya-ghana/",
-      "atlas_url": "https://porterly.ai/atlas/#rw",
-      "waitlist_url": "https://porterly.ai/#join",
+      "atlas_url": "https://porterly.ai/atlas/#RW",
+      "waitlist_url": "https://porterly.ai/rwanda/#join",
       "primary_sources": [
         "Rwanda Law No. 058/2021 (Arts. 14, 22, 48-50)",
         "NCSA Data Protection Office guidelines (dpo.gov.rw)"
-      ]
+      ],
+      "regbench_url": "https://regbench.dev/countries/rw/"
     },
     {
       "code": "KE",
       "name": "Kenya",
       "region": "Africa",
-      "porterly_cohort": "tracked",
+      "porterly_cohort": "expanded_waitlist",
       "statute": "Data Protection Act, 2019 & Registration of Data Controllers and Data Processors Regulations",
       "regulator": "Office of the Data Protection Commissioner (ODPC)",
       "regulator_url": "https://www.odpc.go.ke",
@@ -254,18 +264,19 @@
       "status_2026": "Fully enforceable.",
       "self_serve_providers": "Direct ODPC online portal registration available; local counsel assists with sector classification and transfer safeguards.",
       "guide_url": "https://porterly.ai/guides/africa-privacy-registrations-rwanda-kenya-ghana/",
-      "atlas_url": "https://porterly.ai/atlas/#ke",
-      "waitlist_url": "https://porterly.ai/#join",
+      "atlas_url": "https://porterly.ai/atlas/#KE",
+      "waitlist_url": "https://porterly.ai/kenya/#join",
       "primary_sources": [
         "Kenya Data Protection Act, 2019",
         "ODPC Registration Regulations & mandatory sector schedule (odpc.go.ke)"
-      ]
+      ],
+      "regbench_url": "https://regbench.dev/countries/ke/"
     },
     {
       "code": "GH",
       "name": "Ghana",
       "region": "Africa",
-      "porterly_cohort": "tracked",
+      "porterly_cohort": "expanded_waitlist",
       "statute": "Data Protection Act, 2012 (Act 843)",
       "regulator": "Data Protection Commission (DPC)",
       "regulator_url": "https://www.dataprotection.org.gh",
@@ -277,11 +288,489 @@
       "status_2026": "Actively enforced by the DPC.",
       "self_serve_providers": "None today; Ghanaian legal counsel and accredited compliance partners handle filings.",
       "guide_url": "https://porterly.ai/guides/africa-privacy-registrations-rwanda-kenya-ghana/",
-      "atlas_url": "https://porterly.ai/atlas/#gh",
-      "waitlist_url": "https://porterly.ai/#join",
+      "atlas_url": "https://porterly.ai/atlas/#GH",
+      "waitlist_url": "https://porterly.ai/ghana/#join",
       "primary_sources": [
         "Ghana Data Protection Act, 2012 (Act 843)",
         "Data Protection Commission registration & CDPS guidance (dataprotection.org.gh)"
+      ],
+      "regbench_url": "https://regbench.dev/countries/gh/"
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "region": "LATAM",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Ley Orgánica de Protección de Datos Personales (LOPDP, 2021), Executive Decree No. 904 (2023), and SPDP Resolutions (2024–2026)",
+      "regulator": "SPDP (Superintendencia de Protección de Datos Personales)",
+      "regulator_url": "https://spdp.gob.ec",
+      "local_rep_required": true,
+      "local_rep_summary": "LOPDP Art. 3 and Resolution SPDP-SPDP-2024-0002-R require non-domiciled foreign controllers/processors targeting Ecuador to appoint and register a local 'apoderado especial' (Ecuadorian resident or local company) via an apostilled, Spanish-translated Poder Especial granting unrestricted administrative and judicial representation powers. Official Letter SPDP-IGRD-2026-485-O and Res. SPDP-SPD-2025-0028-R prohibit combining the apoderado especial and DPO roles.",
+      "portal_or_filing": "Foreign entities must register their apoderado especial on the SISPDP portal (servicios.spdp.gob.ec, trámite SPDP-TRA-003), which requires a local Ecuadorian cédula/RUC, apostilled and translated Power of Attorney, and Ecuadorian FirmaEc digital signature, plus accompanying compliance documentation (e.g., RAT). SPDP actively enforces international transfer regularization and DPO registrations.",
+      "cross_border_transfers": "Resolution SPDP-SPD-2026-0004-R (Jan 28, 2026) governs cross-border transfers: US lacks blanket adequacy, requiring SPDP-recognized SCCs/BCRs (with 3-year transfer documentation and regularization/adaptation plans) or prior SPDP authorization if safeguards are absent. Certified DPO (registered via SISPDP, independent of apoderado especial) is mandatory for listed sectors (finance, health, education, telecom, etc.) or large-scale/systematic sensitive or minor data processing under Res. SPDP-SPD-2025-0028-R.",
+      "dpo_requirement": "Conditional — see statutory details and breach window (2 business days (processor to controller), 3 business days (to high-risk data subjects), 5 business days (to SPDP and CSIRT under Res. SPDP-SPD-2026-0040-R)).",
+      "status_2026": "Fully operational and aggressively regulating in 2026: SPDP has enacted binding technical resolutions on apoderado especial registration, certified DPOs (2025), international transfers (Jan 2026), and multi-tier breach notices (2026), creating high local-counsel friction despite painless 15% IVA card withholding.",
+      "self_serve_providers": "Thin/quote-only coverage; verify locally or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/ecuador-lopdp-local-representative/",
+      "atlas_url": "https://porterly.ai/atlas/#EC",
+      "waitlist_url": "https://porterly.ai/ecuador/#join",
+      "regbench_url": "https://regbench.dev/countries/ec/",
+      "primary_sources": [
+        "https://spdp.gob.ec",
+        "https://servicios.spdp.gob.ec (SPDP-TRA-003; Resolutions SPDP-SPDP-2024-0002-R, SPDP-SPD-2025-0028-R, SPDP-SPD-2026-0004-R, SPDP-SPD-2026-0040-R)",
+        "Ecuador LOPDP (2021) & SRI Non-Resident Digital Services IVA (15%) — https://www.sri.gob.ec"
+      ]
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
+      "region": "LATAM",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Personal Data Protection Law No. 29733 & New Regulation Supreme Decree No. 016-2024-JUS (effective March 30, 2025)",
+      "regulator": "Autoridad Nacional de Protección de Datos Personales (ANPD)",
+      "regulator_url": "https://www.gob.pe/anpd",
+      "local_rep_required": true,
+      "local_rep_summary": "DS 016-2024-JUS (Title Preliminar Art. VII, live since March 30, 2025) mandates that foreign controllers targeting or profiling users in Peru designate a representative either 'in' Peru (formal legal POA) or 'for' Peru (accredited contact with operational email notified via Privacy Policy or directly to ANPD). No mainstream self-serve LATAM rep checkout exists, so local counsel is typically needed.",
+      "portal_or_filing": "Foreign controllers must register each personal data bank (e.g., users, customers, marketing) and notify cross-border data flows in the National Registry via ANPD's 100% online SIPDP platform (free, automatic approval subject to subsequent ANPD audit). ANPD actively escalated inspections and fines (up to 100 UIT) in 2025–2026.",
+      "cross_border_transfers": "Cross-border transfers to US or EU cloud infrastructure require adequacy, contractual safeguards (SCCs/BCRs), or consent, plus notification/disclosure to the ANPD in database registrations. A Data Protection Officer (ODP) became mandatory June 30, 2026 for large companies (>2,300 UIT annual sales) or entities processing large volumes or sensitive data, with ANPD maintaining a public DPO directory since April 2026.",
+      "dpo_requirement": "Conditional — see statutory details and breach window (48 hours from awareness to both ANPD and affected individuals for incidents risking large data volumes or serious harm (effective March 30, 2025)).",
+      "status_2026": "Active enforcement; DS 016-2024-JUS live since Mar 2025 (48h breach, rep, RNPDP), ODP deadline hit June 30, 2026, 18% IGV live since Dec 2024",
+      "self_serve_providers": "No transparent self-serve vendor (MyData-TRUST lists quote-only life-sciences coverage). Local counsel or Porterly waitlist.",
+      "guide_url": "https://porterly.ai/guides/peru-pdpl-local-representative/",
+      "atlas_url": "https://porterly.ai/atlas/#PE",
+      "waitlist_url": "https://porterly.ai/peru/#join",
+      "regbench_url": "https://regbench.dev/countries/pe/",
+      "primary_sources": [
+        "https://www.gob.pe/anpd",
+        "https://www.sunat.gob.pe/",
+        "https://busquedas.elperuano.pe/"
+      ]
+    },
+    {
+      "code": "JM",
+      "name": "Jamaica",
+      "region": "LATAM",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Data Protection Act, 2020 and Data Protection (Data Controller Registration) Regulations, 2024",
+      "regulator": "OIC (Office of the Information Commissioner)",
+      "regulator_url": "https://oic.gov.jm",
+      "local_rep_required": true,
+      "local_rep_summary": "Section 9(1) of Jamaica's active DPA 2020 applies extraterritorially from day one to foreign controllers offering goods/services to or monitoring individuals in Jamaica. Under Section 9(2)–(3), every in-scope non-established controller must nominate a representative established in Jamaica (resident individual, Jamaican company, or local office). Representation is handled through Kingston law firms or niche Caribbean privacy consultancies with corporate fines reaching up to 4% of gross worldwide turnover.",
+      "portal_or_filing": "Every in-scope data controller must register online via the My OIC Portal under Sections 15–16 and the 2024 Registration Regulations, paying annual renewal fees. Registration requires organizational tax ID / TRN particulars alongside details of the Jamaica-established local representative and DPO (if applicable).",
+      "cross_border_transfers": "The Eighth Data Protection Standard (Section 31) allows transfers to US/EU cloud regions when backed by an adequate level of protection, explicit consent, contractual necessity, or appropriate contractual safeguards. Section 20 mandates appointing a DPO for public authorities, large-scale sensitive/criminal-data processors, regular systematic monitoring, or upon OIC notice.",
+      "dpo_requirement": "Conditional — see statutory details and breach window (72 hours to OIC upon awareness (Section 21), plus affected data subjects).",
+      "status_2026": "Active DPA 2020 requires local Jamaica rep & annual OIC registration; 15% digital GCT 2027.",
+      "self_serve_providers": "Thin/quote-only coverage; verify locally or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/jamaica-dpa-local-representative/",
+      "atlas_url": "https://porterly.ai/atlas/#JM",
+      "waitlist_url": "https://porterly.ai/jamaica/#join",
+      "regbench_url": "https://regbench.dev/countries/jm/",
+      "primary_sources": [
+        "https://oic.gov.jm",
+        "https://japarliament.gov.jm",
+        "https://www.jamaicatax.gov.jm"
+      ]
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "region": "Europe",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law on Personal Data Protection (Zakon o zaštiti podataka o ličnosti — ZZPL, Official Gazette RS No. 87/2018)",
+      "regulator": "Poverenik (Commissioner for Information of Public Importance and Personal Data Protection)",
+      "regulator_url": "https://www.poverenik.rs",
+      "local_rep_required": true,
+      "local_rep_summary": "ZZPL Art. 44 mirrors GDPR Art. 27 and requires written designation of a local Serbian representative—note that EU companies are NOT exempt because Serbia is outside the EEA. Representative acts as a contact conduit without assuming the foreign controller's substantive liability. Specialist quote-only Serbian Art. 44 rep providers (e.g., Comply, MyData-TRUST) are live; mainstream EU self-serve platforms do not list Serbia.",
+      "portal_or_filing": "No general privacy database registration (ZZPL uses internal Records of Processing Activities; DPO details notified to Poverenik only if DPO is required). However, direct B2C PDV filing on ePorezi hits a local-credential wall requiring a Serbian fiscal representative (bypassed via MoR or pure B2B). Statutory privacy fines are capped at RSD 2M (~EUR 17,000).",
+      "cross_border_transfers": "EU/EEA and Convention 108 countries are adequate, so EU cloud hosting flows freely with no permit. The US lacks adequacy, and Poverenik's official 2020 SCCs cover only unaltered Controller-to-Processor text (EU 2021 SCCs are not auto-recognized). Using modified US cloud DPAs or C2C clauses technically requires prior Poverenik approval under Art. 65(3); hosting Serbian customer data in an EU cloud region avoids this trap. DPO is conditional (mirrors GDPR Art. 37).",
+      "dpo_requirement": "Conditional — see statutory details and breach window (72 hours to Poverenik (ZZPL Art. 52); without undue delay to subjects if high risk).",
+      "status_2026": "Active GDPR-mirror regime (ZZPL) with quote-only Art. 44 rep options and MoR-solvable 20% PDV, plus US-cloud SCC friction (Art. 65(3)).",
+      "self_serve_providers": "Quote-only niche coverage (Comply.rs, MyData-TRUST); no transparent self-serve platform. Porterly waitlist open.",
+      "guide_url": "https://porterly.ai/guides/serbia-zzpl-local-representative/",
+      "atlas_url": "https://porterly.ai/atlas/#RS",
+      "waitlist_url": "https://porterly.ai/serbia/#join",
+      "regbench_url": "https://regbench.dev/countries/rs/",
+      "primary_sources": [
+        "https://www.poverenik.rs",
+        "Serbia Law on Personal Data Protection (ZZPL, Official Gazette RS No. 87/2018, Arts. 3, 44, 52, 65) & Poverenik 2020 Standard Contractual Clauses",
+        "Serbia Tax Administration (Poreska uprava) Non-Resident Digital PDV (20%) & Fiscal Representative Rules"
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "region": "MENA",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law No. 09-08 on the Protection of Individuals with Regard to the Processing of Personal Data (2009)",
+      "regulator": "Commission Nationale de contrôle de la protection des Données à caractère Personnel (CNDP)",
+      "regulator_url": "https://www.cndp.ma",
+      "local_rep_required": true,
+      "local_rep_summary": "Purely remote US/EU SaaS without processing means or local agents in Morocco falls outside Art. 2, though using local SDKs/subprocessors or Moroccan entities brings CNDP jurisdiction into play and mandates notifying CNDP of a Moroccan representative. Criminal penalties reach MAD 50,000–300,000 (doubled for legal entities) and up to 2 years imprisonment.",
+      "portal_or_filing": "Law 09-08 is an ex-ante filing regime: in-scope standard processing needs a prior declaration (récépissé), while sensitive data, CIN national IDs, file interconnections, and non-adequate transfers require prior CNDP authorization (Forms F112/F113, often involving wet-signed powers of attorney and formal notices).",
+      "cross_border_transfers": "CNDP's adequacy whitelist covers the EEA, UK, Switzerland, and Canada, but does NOT recognize the United States en bloc. In-scope transfers to US cloud require prior CNDP authorization plus explicit unambiguous data subject consent or CNDP-approved contractual safeguards. Neither DPOs nor breach notifications are legally mandated yet under Law 09-08.",
+      "dpo_requirement": "None — see statutory details and breach window (No statutory breach notification deadline under Law 09-08 (pending modernization reform)).",
+      "status_2026": "Law 09-08 remains active with heightened CNDP audit/enforcement posture while draft modernization amendments (covering AI, blockchain, and updated accountability) progress through the General Secretariat of the Government; 20% non-resident digital VAT is fully operational.",
+      "self_serve_providers": "Thin/quote-only coverage; verify locally or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/morocco-cndp-foreign-saas/",
+      "atlas_url": "https://porterly.ai/atlas/#MA",
+      "waitlist_url": "https://porterly.ai/morocco/#join",
+      "regbench_url": "https://regbench.dev/countries/ma/",
+      "primary_sources": [
+        "https://www.cndp.ma",
+        "https://www.tax.gov.ma",
+        "Law No. 09-08 (Morocco Data Protection) & Morocco Finance Law 2024 (DGI non-resident digital VAT)"
+      ]
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "region": "MENA",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law No. 18-07 of June 10, 2018 (as amended by Law No. 25-11 of July 24, 2025)",
+      "regulator": "Autorité Nationale de Protection des Données à Caractère Personnel (ANPDP)",
+      "regulator_url": "https://anpdp.dz",
+      "local_rep_required": true,
+      "local_rep_summary": "Law 18-07 (operational since August 2023 and modernized by Law 25-11 in July 2025) applies to foreign controllers processing personal data of Algerian residents or using processing means in Algeria. Under Article 4, non-established controllers must appoint a local representative in Algeria who assumes full statutory rights, duties, and liabilities without prejudice to personal liability. Violations carry administrative sanctions and criminal penalties of 2 to 5 years imprisonment.",
+      "portal_or_filing": "Routine processing requires prior declaration via the ANPDP portal (portail.anpdp.dz), while sensitive data, database interconnection, and all cross-border transfers require formal prior authorization before processing starts. The ANPDP has a 2-month statutory review window for authorizations where administrative silence equals refusal. Severe non-compliance risks authorization withdrawal, criminal prosecution, and coordinated network/ISP access restrictions.",
+      "cross_border_transfers": "Under Articles 44–45, transferring or hosting Algerian personal data on foreign US/EU cloud infrastructure or external SaaS/AI tools requires prior ANPDP authorization and destination adequacy (or narrow statutory derogations). Law 25-11 of July 2025 added mandatory DPO appointment, ROPA, DPIAs, and a 5-day breach notification mandate to the ANPDP. Unapproved cross-border transfers carry criminal penalties up to 5 years imprisonment.",
+      "dpo_requirement": "Mandatory — see statutory details and breach window (5 days to ANPDP (Law 25-11)).",
+      "status_2026": "Law 25-11 adds DPO & 5-day breach notice; ANPDP prior transfer permits strictly enforced.",
+      "self_serve_providers": "None today. European GDPR Art. 27 platforms (Prighter, DataRep, EDPO) do not cover this market; local counsel only, or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/algeria-anpdp-foreign-saas/",
+      "atlas_url": "https://porterly.ai/atlas/#DZ",
+      "waitlist_url": "https://porterly.ai/algeria/#join",
+      "regbench_url": "https://regbench.dev/countries/dz/",
+      "primary_sources": [
+        "https://anpdp.dz",
+        "https://portail.anpdp.dz",
+        "https://www.dlapiperdataprotection.com/index.html?t=law&c=DZ",
+        "https://cms.law/en/int/expert-guides/cms-expert-guide-to-data-protection-and-cyber-security-laws/algeria"
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "region": "APAC",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Digital Personal Data Protection Act, 2023 (DPDP Act) & DPDP Rules, 2025 (notified Nov 2025)",
+      "regulator": "Data Protection Board of India (DPBI) / MeitY",
+      "regulator_url": "https://dpbi.gov.in",
+      "local_rep_required": true,
+      "local_rep_summary": "Notified in Nov 2025, the DPDP Rules phase in full business compliance on May 13, 2027 (penalties up to INR 250 crore). Ordinary foreign SaaS vendors do not need an Indian privacy representative; only designated Significant Data Fiduciaries (SDFs) must maintain an India-based DPO.",
+      "portal_or_filing": "Foreign SaaS firms have no routine DPDP registration portal (Consent Manager registration went live Nov 2026) and low blocking risk under IT Act Sec. 69A for ordinary dev-tools. However, India enforces a strict two-clock breach regime: 6-hour CERT-In cyber incident reporting today, plus 72-hour DPBI breach reports starting May 13, 2027.",
+      "cross_border_transfers": "DPDP Act Section 16 uses a default-allow ('negative list') model, permitting US/EU cloud hosting unless MeitY blacklists a specific country (sectoral rules like RBI payments localization apply separately). Only SDFs must appoint an India-based DPO, though Indian enterprise buyers increasingly audit SaaS DPAs ahead of May 2027.",
+      "dpo_requirement": "Conditional — see statutory details and breach window (6 hours (CERT-In cyber incidents) + without delay / 72h detailed report to DPBI (DPDP Rule 7, eff. May 13, 2027)).",
+      "status_2026": "DPDP Rules 2025 notified Nov 2025; DPBI & Consent Manager registration live Nov 2026; full business enforcement May 13, 2027",
+      "self_serve_providers": "None today. European GDPR Art. 27 platforms (Prighter, DataRep, EDPO) do not cover this market; local counsel only, or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/india-dpdp-rules-foreign-saas/",
+      "atlas_url": "https://porterly.ai/atlas/#IN",
+      "waitlist_url": "https://porterly.ai/india/#join",
+      "regbench_url": "https://regbench.dev/countries/in/",
+      "primary_sources": [
+        "https://dpbi.gov.in",
+        "https://www.meity.gov.in (DPDP Act 2023 & DPDP Rules 2025)",
+        "https://www.gst.gov.in (OIDAR GST REG-10 & GSTR-5A)"
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "region": "LATAM",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Personal Data Protection Law No. 25.326 (PDPL) & Decree 1558/2001 (GDPR-style replacement bill still pending in Congress)",
+      "regulator": "Agencia de Acceso a la Información Pública (AAIP)",
+      "regulator_url": "https://www.argentina.gob.ar/aaip",
+      "local_rep_required": true,
+      "local_rep_summary": "AAIP applies Law 25.326 to foreign controllers processing data of Argentine residents and requires foreign entities registering databases in the RNBD without a local CUIT to appoint a local representative holding an Argentine CUIT. No automated self-serve privacy rep market exists for Argentina, so compliance relies on local counsel or affiliates.",
+      "portal_or_filing": "Article 21 of Law 25.326 mandates registering personal databases in AAIP's National Register of Personal Databases (RNBD) via Argentina's TAD/GDE digital government portal, which requires a local CUIT. Enforcement against pure offshore SaaS without local operations has historically been limited, but strict statutory compliance creates an administrative wall.",
+      "cross_border_transfers": "EU/EEA and UK cloud regions are recognized as adequate by AAIP, whereas the US is not adequate and requires approved contractual safeguards—such as AAIP Disposition 60-E/2016 clauses or the newly approved Council of Europe Convention 108+ Model Contractual Clauses (AAIP Res. 188/2026)—or explicit consent. No statutory DPO is mandated under Law 25.326.",
+      "dpo_requirement": "None — see statutory details and breach window (Not statutorily mandatory under Law 25.326 (recommended under AAIP Res. 47/2018; mandatory breach notice remains in pending reform bill)).",
+      "status_2026": "Active; Law 25.326 still in force with updated AAIP sanctions & Res. 188/2026 Convention 108+ MCCs; ARCA replaced AFIP",
+      "self_serve_providers": "Thin/quote-only coverage; verify locally or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/argentina-uruguay-pdpl-foreign-saas/",
+      "atlas_url": "https://porterly.ai/atlas/#AR",
+      "waitlist_url": "https://porterly.ai/argentina/#join",
+      "regbench_url": "https://regbench.dev/countries/ar/",
+      "primary_sources": [
+        "https://www.argentina.gob.ar/aaip",
+        "https://www.arca.gob.ar/",
+        "https://www.boletinoficial.gob.ar/"
+      ]
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "region": "LATAM",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law No. 18,331 (Personal Data Protection and Habeas Data Act), as amended by Law No. 19,670 and Decree No. 64/020",
+      "regulator": "URCDP (Unidad Reguladora y de Control de Datos Personales)",
+      "regulator_url": "https://www.gub.uy/unidad-reguladora-control-datos-personales",
+      "local_rep_required": false,
+      "local_rep_summary": "Article 37 of Law 19,670 and Article 1 of Decree 64/020 establish GDPR-style extraterritorial scope (offering goods/services, monitoring behavior in Uruguay, or using local technical means). Unlike GDPR Art. 27, there is no universal statutory local rep mandate for all foreign SaaS, but practical URCDP compliance often relies on local counsel or a local proxy.",
+      "portal_or_filing": "Articles 28-29 of Law 18,331 require registering personal data databases with URCDP. The online URCDP portal (gub.uy) typically expects a local Uruguayan RUT tax ID, creating an administrative wall for non-resident SaaS without a branch or local legal representative. Sanctions include fines up to 500,000 Indexed Units and database suspension.",
+      "cross_border_transfers": "Uruguay holds EU adequacy and ratified Convention 108+. EU/EEA cloud is deemed adequate and flows freely. The US lacks blanket adequacy, so US cloud requires approved SCCs (e.g., RIPD or Convention 108+ clauses), explicit informed consent, or URCDP authorization. DPO is mandatory for public bodies, core sensitive-data processors, or private entities systematically processing >35,000 data subjects.",
+      "dpo_requirement": "Conditional — see statutory details and breach window (72 hours to URCDP (coordinated with CERT.uy); initiate containment within 24 hours; notify affected subjects if high risk).",
+      "status_2026": "Mature, EU-adequate privacy regime actively enforced by URCDP under Law 18,331 and Decree 64/020, paired with an established 22% non-resident digital IVA framework.",
+      "self_serve_providers": "None today. European GDPR Art. 27 platforms (Prighter, DataRep, EDPO) do not cover this market; local counsel only, or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/argentina-uruguay-pdpl-foreign-saas/",
+      "atlas_url": "https://porterly.ai/atlas/#UY",
+      "waitlist_url": "https://porterly.ai/uruguay/#join",
+      "regbench_url": "https://regbench.dev/countries/uy/",
+      "primary_sources": [
+        "https://www.gub.uy/unidad-reguladora-control-datos-personales",
+        "Uruguay Law No. 18,331, Law No. 19,670 (Art. 37), and Regulatory Decree No. 64/020 (URCDP)",
+        "Uruguay DGI Non-Resident Digital Services IVA (22%) — https://www.gub.uy/direccion-general-impositiva"
+      ]
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "region": "APAC",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law No. 94-V 'On Personal Data and Their Protection' (as amended through 2025–2026)",
+      "regulator": "Ministry of Digital Development, Innovations and Aerospace Industry (MDDIAI) / Committee for Information Security",
+      "regulator_url": "https://www.gov.kz/memleket/entities/mdai",
+      "local_rep_required": false,
+      "local_rep_summary": "Law No. 94-V reaches foreign operators systematically collecting Kazakhstani residents' data and requires appointing a person responsible for organizing data processing, with no self-serve rep market. Mid-2026 amendments further expand cryptographic protection, data-masking, and state registry/oversight duties.",
+      "portal_or_filing": "Tax authorities track payment transfers and hold statutory authority to order ISP access blocking against foreign digital platforms that fail to register or remit 16% VAT. Privacy rules also require local database infrastructure and a 1-business-day breach notification to the Committee for Information Security.",
+      "cross_border_transfers": "Article 12(2) of Law No. 94-V strictly requires primary databases and 'digital objects' containing Kazakhstani citizens' personal data to be physically hosted on servers inside Kazakhstan before any secondary cross-border transfer (permitted with consent or adequacy). Combined with a 1-business-day breach clock, US/EU-only cloud SaaS faces non-compliance risk if targeting Kazakhstan.",
+      "dpo_requirement": "Mandatory — see statutory details and breach window (1 business day to the authorized state body (Committee for Information Security / MDDIAI)).",
+      "status_2026": "16% VAT hike (Jan 2026) + ISP blocking for tax non-compliance + strict Art. 12(2) localization & mid-2026 security amendments",
+      "self_serve_providers": "None today. European GDPR Art. 27 platforms (Prighter, DataRep, EDPO) do not cover this market; local counsel only, or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/georgia-kazakhstan-data-protection-foreign-saas/",
+      "atlas_url": "https://porterly.ai/atlas/#KZ",
+      "waitlist_url": "https://porterly.ai/kazakhstan/#join",
+      "regbench_url": "https://regbench.dev/countries/kz/",
+      "primary_sources": [
+        "https://adilet.zan.kz/eng/docs/Z1300000094",
+        "https://www.gov.kz/memleket/entities/mdai",
+        "https://kgd.gov.kz/en"
+      ]
+    },
+    {
+      "code": "AL",
+      "name": "Albania",
+      "region": "Europe",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law No. 124/2024 on Personal Data Protection (enacted Dec 2024, effective 2025)",
+      "regulator": "Information and Data Protection Commissioner (IDP)",
+      "regulator_url": "https://idp.al",
+      "local_rep_required": true,
+      "local_rep_summary": "Law No. 124/2024 fully aligns Albania with the EU GDPR and applies extraterritorially to foreign SaaS offering services to or monitoring users in Albania. Article 25 mandates appointing a written local representative in Albania and notifying the Commissioner. The controller retains principal liability, with administrative fines reaching ALL 20 million or 4% of global annual turnover.",
+      "portal_or_filing": "Law No. 124/2024 abolished the 2008 blanket processing registry in favor of internal Records of Processing Activities (Art. 29), limiting prior consultation to unmitigated high-risk DPIAs. However, foreign controllers must notify the IDP of their designated local representative, and B2C VAT filers must appoint a local fiscal representative with the General Directorate of Taxes (DPT).",
+      "cross_border_transfers": "Law No. 124/2024 eliminated routine prior individual transfer authorizations, permitting US/EU cloud transfers via adequacy decisions, IDP-approved Standard Contractual Clauses (SCCs), or Binding Corporate Rules (BCRs). DPO designation mirrors GDPR Art. 37 triggers (public bodies, large-scale systematic monitoring, or large-scale sensitive data). Breach notification follows a strict 72-hour GDPR window.",
+      "dpo_requirement": "Conditional — see statutory details and breach window (72 hours to IDP; without undue delay to data subjects if high risk).",
+      "status_2026": "GDPR-aligned Law 124/2024 active; mandatory local privacy rep & fiscal rep for B2C VAT",
+      "self_serve_providers": "Thin/quote-only coverage; verify locally or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/non-eu-balkans-privacy-representatives/",
+      "atlas_url": "https://porterly.ai/atlas/#AL",
+      "waitlist_url": "https://porterly.ai/albania/#join",
+      "regbench_url": "https://regbench.dev/countries/al/",
+      "primary_sources": [
+        "https://idp.al",
+        "https://www.tatime.gov.al",
+        "https://www.dlapiperdataprotection.com/index.html?t=law&c=AL"
+      ]
+    },
+    {
+      "code": "BA",
+      "name": "Bosnia and Herzegovina",
+      "region": "Europe",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law on Personal Data Protection (Official Gazette of BiH No. 12/25, applicable Oct 4, 2025)",
+      "regulator": "Personal Data Protection Agency in Bosnia and Herzegovina (AZLP)",
+      "regulator_url": "https://www.azlp.ba",
+      "local_rep_required": true,
+      "local_rep_summary": "Fully applicable since October 4, 2025, the GDPR-aligned PDPL extends extraterritorially under Article 6 to foreign companies offering goods or services to or monitoring individuals in BiH. Article 29 mandates a written representative domiciled or established in BiH to liaise with the AZLP and data subjects. The foreign controller remains directly liable for statutory fines and enforcement.",
+      "portal_or_filing": "The 2025 PDPL abolished legacy central filing-system registration with the AZLP, replacing it with GDPR-style internal Records of Processing Activities (RoPA) and accountability documentation. Foreign SaaS providers must publish their BiH representative's details in privacy notices and make compliance records available to AZLP on request.",
+      "cross_border_transfers": "Cross-border transfers to US or EU clouds are permitted under Council of Ministers adequacy decisions, AZLP-adopted SCCs, BCRs, or statutory derogations such as explicit informed consent. DPO appointment follows GDPR thresholds for public authorities, large-scale systematic monitoring, or large-scale special-category data. Qualifying breaches must be reported to AZLP within 72 hours.",
+      "dpo_requirement": "Conditional — see statutory details and breach window (72 hours to AZLP; without undue delay to data subjects if high risk).",
+      "status_2026": "GDPR-aligned 2025 PDPL active (Art. 29 local rep); MoR handles 17% BiH VAT cleanly",
+      "self_serve_providers": "No transparent self-serve vendor (MyData-TRUST lists quote-only life-sciences coverage). Local counsel or Porterly waitlist.",
+      "guide_url": "https://porterly.ai/guides/non-eu-balkans-privacy-representatives/",
+      "atlas_url": "https://porterly.ai/atlas/#BA",
+      "waitlist_url": "https://porterly.ai/bosnia-herzegovina/#join",
+      "regbench_url": "https://regbench.dev/countries/ba/",
+      "primary_sources": [
+        "https://www.azlp.ba",
+        "https://www.uino.gov.ba",
+        "https://www.dlapiperdataprotection.com/index.html?t=law&c=BA"
+      ]
+    },
+    {
+      "code": "MD",
+      "name": "Moldova",
+      "region": "Europe",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law No. 195/2024 on Personal Data Protection (effective Aug 23, 2026)",
+      "regulator": "National Centre for Personal Data Protection (CNPDCP)",
+      "regulator_url": "https://datepersonale.md",
+      "local_rep_required": true,
+      "local_rep_summary": "Entering into force on August 23, 2026, Law No. 195/2024 replaces Law No. 133/2011 and aligns Moldova with the EU GDPR. Article 27 requires non-EEA controllers offering services to or monitoring users in Moldova to designate a local Data Protection Representative in Moldova (EEA-established firms qualify for an exemption). Tiered GDPR-style turnover fines (2% to 4%) phase in against principal controllers.",
+      "portal_or_filing": "Law No. 195/2024 abolished Moldova's legacy operator/database registration requirement under Law No. 133/2011, shifting to GDPR accountability via internal RoPA and DPIAs. Direct VAT registration through sfs.md is remote and English-accessible without local ID walls, and MoRs handle it automatically.",
+      "cross_border_transfers": "Outbound transfers are permitted freely to EEA states and CNPDCP-whitelisted adequate jurisdictions, while US and other third-country cloud transfers rely on SCCs, BCRs, or statutory derogations. Article 37 DPO designation mirrors GDPR criteria for public bodies, large-scale monitoring, and sensitive data. Articles 33–34 require 72-hour breach notification to CNPDCP.",
+      "dpo_requirement": "Conditional — see statutory details and breach window (72 hours to CNPDCP; without undue delay to data subjects if high risk).",
+      "status_2026": "Law 195/2024 GDPR regime live Aug 2026 (Art. 27 rep for non-EEA); MoR handles 20% VAT",
+      "self_serve_providers": "No transparent self-serve vendor (MyData-TRUST lists quote-only life-sciences coverage). Local counsel or Porterly waitlist.",
+      "guide_url": "https://porterly.ai/guides/non-eu-balkans-privacy-representatives/",
+      "atlas_url": "https://porterly.ai/atlas/#MD",
+      "waitlist_url": "https://porterly.ai/moldova/#join",
+      "regbench_url": "https://regbench.dev/countries/md/",
+      "primary_sources": [
+        "https://datepersonale.md",
+        "https://sfs.md",
+        "https://www.dlapiperdataprotection.com/index.html?t=law&c=MD"
+      ]
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "region": "Europe",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law on Personal Data Protection (Official Gazette No. 42/2020, amended No. 101/2025)",
+      "regulator": "Personal Data Protection Agency (AZLP)",
+      "regulator_url": "https://azlp.mk",
+      "local_rep_required": true,
+      "local_rep_summary": "North Macedonia's GDPR-aligned LPDP applies extraterritorially to foreign controllers targeting local users and mandates a written local representative in North Macedonia under Article 31. Mirroring GDPR Article 27, the representative serves as a local contact point without assuming the principal's statutory liability. Fines for severe infringements reach up to 4% of global annual turnover.",
+      "portal_or_filing": "The 2020 LPDP abolished general central database registration in favor of internal RoPA, retaining Agency notification only for high-risk DPIA processing and streamlined transfers. For B2C VAT, however, registering a fiscal representative with the PRO requires formal notarized documentation and a foreign tax residency certificate.",
+      "cross_border_transfers": "A landmark 2025 amendment (Official Gazette No. 101/2025) expanded streamlined cross-border transfers from EU/EEA countries to all NATO member states—including the US and UK—requiring only a simple notification to the AZLP rather than prior approval. Transfers outside EU/EEA/NATO require adequacy, SCCs, or BCRs. DPO rules mirror GDPR Art. 37, and breach notice is 72 hours.",
+      "dpo_requirement": "Conditional — see statutory details and breach window (72 hours to AZLP; without undue delay to data subjects if high risk).",
+      "status_2026": "GDPR LPDP active (2025 NATO transfer easing); Art. 31 privacy rep & B2C fiscal rep required",
+      "self_serve_providers": "No transparent self-serve vendor (MyData-TRUST lists quote-only life-sciences coverage). Local counsel or Porterly waitlist.",
+      "guide_url": "https://porterly.ai/guides/non-eu-balkans-privacy-representatives/",
+      "atlas_url": "https://porterly.ai/atlas/#MK",
+      "waitlist_url": "https://porterly.ai/north-macedonia/#join",
+      "regbench_url": "https://regbench.dev/countries/mk/",
+      "primary_sources": [
+        "https://azlp.mk",
+        "https://www.ujp.gov.mk",
+        "https://www.dlapiperdataprotection.com/index.html?t=law&c=MK"
+      ]
+    },
+    {
+      "code": "ME",
+      "name": "Montenegro",
+      "region": "Europe",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Personal Data Protection Law (Official Gazette No. 133/26, in force Sept 19, 2026; applies Mar 19, 2027)",
+      "regulator": "Agency for Personal Data Protection and Free Access to Information (AZLP)",
+      "regulator_url": "https://www.azlp.me",
+      "local_rep_required": false,
+      "local_rep_summary": "Montenegro's new GDPR-aligned PDPL (Official Gazette No. 133/26) entered into force on September 19, 2026, with a 6-month transition period until full application on March 19, 2027. Article 3 applies extraterritorially to foreign SaaS targeting Montenegrin users and requires appointing a written local representative or attorney in Montenegro. Fines scale up to EUR 2 million or 4% of global turnover on the controller.",
+      "portal_or_filing": "Law No. 133/26 transitions Montenegro away from legacy 2008 filing-system registries toward GDPR accountability, internal RoPA, and DPIAs ahead of the March 19, 2027 full application date. No local digital ID attestation wall blocks foreign privacy compliance, though VAT registration above EUR 30,000 requires local tax agent filing.",
+      "cross_border_transfers": "Transfers are permitted to EU/EEA states, Convention 108+ signatories, and adequate countries, while US and other third-country transfers require AZLP-approved SCCs or BCRs rather than relying solely on unaligned EU clauses. Article 38 mandates a DPO for public bodies, large-scale systematic monitoring, or large-scale sensitive data. Mandatory 72-hour breach reporting takes effect March 19, 2027.",
+      "dpo_requirement": "Conditional — see statutory details and breach window (72 hours to AZLP (effective Mar 19, 2027); without undue delay to subjects if high risk).",
+      "status_2026": "New GDPR PDPL (133/26) in transition until Mar 2027; 21% B2C VAT lacks MoR collection",
+      "self_serve_providers": "Thin/quote-only coverage; verify locally or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/non-eu-balkans-privacy-representatives/",
+      "atlas_url": "https://porterly.ai/atlas/#ME",
+      "waitlist_url": "https://porterly.ai/montenegro/#join",
+      "regbench_url": "https://regbench.dev/countries/me/",
+      "primary_sources": [
+        "https://www.azlp.me",
+        "https://eporezi.me",
+        "https://www.dlapiperdataprotection.com/index.html?t=law&c=ME"
+      ]
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "region": "Europe",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law of Georgia on Personal Data Protection (adopted June 14, 2023; in force March 1, 2024; late-2025/2026 amendments transferring supervision to State Audit Office)",
+      "regulator": "State Audit Office of Georgia (assumed all PDPS supervisory functions effective March 2, 2026)",
+      "regulator_url": "https://sao.ge",
+      "local_rep_required": true,
+      "local_rep_summary": "Effective March 2, 2026, Georgia abolished the independent Personal Data Protection Service (PDPS) and transferred all inspection, breach-intake, and enforcement powers to the State Audit Office (SAO), while substantive obligations under the 2023 Law remain unchanged. Foreign SaaS without local technical means in Georgia (or established in the EU/EEA) generally avoid the Art. 34 special rep mandate, though local cookies/tracking scripts can create interpretive grey zones.",
+      "portal_or_filing": "No general database registration for remote foreign SaaS. B2C VAT registration on rs.ge is accessible without a local fiscal rep. However, if Art. 34 special rep or Art. 37 non-adequate transfer permission applies, Georgian-language filings with the State Audit Office are required.",
+      "cross_border_transfers": "EU/EEA and adequacy-list jurisdictions receive Georgian data freely (EU cloud requires no permit). The United States is NOT on Georgia's adequacy list: under Chapter V / Art. 37, transferring personal data to the US on contractual grounds requires prior permission from the supervisory authority (now SAO), unless relying on explicit informed written consent (warning of lack of adequacy) or contractual necessity. DPO (Art. 33) is mandatory for public bodies, financial/telecom/health sectors, or large-scale systematic monitoring / special-category processing.",
+      "dpo_requirement": "Conditional — see statutory details and breach window (72 hours to State Audit Office of Georgia (formerly PDPS); notify data subjects if high risk).",
+      "status_2026": "GDPR-aligned 2023 Law is active in 2026 under a new regulator after the Personal Data Protection Service (PDPS) was abolished and absorbed into the State Audit Office on March 2, 2026; 18% digital VAT is streamlined via MoR or rs.ge, while US-cloud contractual transfers require SAO permission (EU cloud avoids permit).",
+      "self_serve_providers": "No transparent self-serve vendor (MyData-TRUST lists quote-only life-sciences coverage). Local counsel or Porterly waitlist.",
+      "guide_url": "https://porterly.ai/guides/georgia-kazakhstan-data-protection-foreign-saas/",
+      "atlas_url": "https://porterly.ai/atlas/#GE",
+      "waitlist_url": "https://porterly.ai/georgia/#join",
+      "regbench_url": "https://regbench.dev/countries/ge/",
+      "primary_sources": [
+        "https://sao.ge",
+        "Law of Georgia on Personal Data Protection (June 14, 2023, in force March 1, 2024; 2025/2026 amendments transferring PDPS to State Audit Office effective March 2, 2026) — https://matsne.gov.ge",
+        "Georgia Revenue Service Non-Resident Digital Services VAT (18%) Portal — https://rs.ge"
+      ]
+    },
+    {
+      "code": "CI",
+      "name": "Côte d'Ivoire",
+      "region": "Africa",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law No. 2013-450 of June 19, 2013 on the Protection of Personal Data",
+      "regulator": "Autorité de Régulation des Télécommunications/TIC de Côte d'Ivoire (ARTCI)",
+      "regulator_url": "https://www.artci.ci",
+      "local_rep_required": true,
+      "local_rep_summary": "Law No. 2013-450 applies to data collection and processing affecting Ivorian territory, and Decree No. 2015-79 requires formal prior authorization applications to be submitted by a legal entity incorporated under Ivorian law or an authorized local proxy. No self-serve privacy representative service exists; foreign SaaS companies need local Ivorian counsel to file ARTCI compliance dossiers.",
+      "portal_or_filing": "Under Article 7 and Article 26, prior authorization from ARTCI is mandatory before processing sensitive data, national IDs, or even standard telephone numbers, as well as before any non-ECOWAS transfer. Appointing an optional Data Protection Correspondent (CPDCP) exempts routine declarations but never exempts prior authorizations. Dossiers must be filed in French via local Ivorian representation.",
+      "cross_border_transfers": "Article 26 strictly requires explicit prior ARTCI authorization before transferring personal data outside ECOWAS—capturing standard US and EU cloud hosting even where the destination offers adequate protection. Law 2013-450 omits a fixed statutory breach notification clock (ARTCI imposes breach procedures in individual authorizations), and appointing a DPO/correspondent (CPDCP) is optional.",
+      "dpo_requirement": "None — see statutory details and breach window (No fixed statutory hours (case-by-case via ARTCI decisions)).",
+      "status_2026": "Strict ARTCI prior approval for US/EU cloud + phone numbers; 18% B2B/B2C digital VAT",
+      "self_serve_providers": "Thin/quote-only coverage; verify locally or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/francophone-west-africa-privacy-ci-sn/",
+      "atlas_url": "https://porterly.ai/atlas/#CI",
+      "waitlist_url": "https://porterly.ai/cote-divoire/#join",
+      "regbench_url": "https://regbench.dev/countries/ci/",
+      "primary_sources": [
+        "https://www.artci.ci",
+        "https://www.autoritedeprotection.ci",
+        "https://www.dlapiperdataprotection.com/index.html?t=law&c=CI",
+        "https://www.vatcalc.com/ivory-coast/ivory-coast-vat-on-digital-services/"
+      ]
+    },
+    {
+      "code": "SN",
+      "name": "Senegal",
+      "region": "Africa",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Law No. 2008-12 of January 25, 2008 on Personal Data Protection (and Decree No. 2008-721)",
+      "regulator": "Commission de Protection des Données Personnelles (CDP)",
+      "regulator_url": "https://www.cdp.sn",
+      "local_rep_required": true,
+      "local_rep_summary": "Article 2 of Law No. 2008-12 captures non-established controllers using processing means in Senegal (beyond mere transit) and explicitly mandates designating a representative established on Senegalese territory. Designation does not absolve the foreign controller of direct legal actions or administrative fines (XOF 1M to XOF 100M). While modernization bills remain under discussion, Law 2008-12 is actively enforced by the CDP and requires local counsel rather than self-serve reps.",
+      "portal_or_filing": "Articles 18-21 require prior declaration for routine processing and prior authorization for sensitive, biometric, or national ID data with the CDP before launch. Filings are conducted in French and foreign controllers subject to Art. 2 must interface through a locally established representative. Enforcement centers on formal notices, processing bans, and fines up to XOF 100M rather than automated ISP blocking.",
+      "cross_border_transfers": "Cross-border transfers require adequate protection in the destination country plus prior notification/authorization from the CDP; US or non-adequate cloud storage requires explicit CDP approval or narrow statutory derogations (express consent or contract necessity). Law 2008-12 does not impose a mandatory private-sector DPO or fixed statutory breach notification deadline, though controllers must name a privacy contact to the CDP.",
+      "dpo_requirement": "None — see statutory details and breach window (No statutory window (Law 2008-12 lacks mandatory breach notice)).",
+      "status_2026": "Active CDP enforcement, Art. 2 local rep + prior filings, and 18% remote digital VAT",
+      "self_serve_providers": "Thin/quote-only coverage; verify locally or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/francophone-west-africa-privacy-ci-sn/",
+      "atlas_url": "https://porterly.ai/atlas/#SN",
+      "waitlist_url": "https://porterly.ai/senegal/#join",
+      "regbench_url": "https://regbench.dev/countries/sn/",
+      "primary_sources": [
+        "https://www.cdp.sn",
+        "https://www.dlapiperdataprotection.com/index.html?t=law&c=SN",
+        "https://www.vatcalc.com/senegal/senegal-vat-on-digital-services/"
+      ]
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia",
+      "region": "Africa",
+      "porterly_cohort": "expanded_waitlist",
+      "statute": "Data Protection Act No. 3 of 2021",
+      "regulator": "Office of the Data Protection Commissioner (ODPC)",
+      "regulator_url": "https://www.dataprotection.gov.zm",
+      "local_rep_required": true,
+      "local_rep_summary": "Zambia's DPA 2021 applies extraterritorially to foreign entities offering goods or services to, or monitoring, individuals in Zambia and entered active enforcement following the April 30, 2025 ODPC registration deadline. Foreign controllers and processors must appoint and disclose a local representative in Zambia on ODPC Form I. Violations carry severe administrative fines up to 2% of annual turnover alongside potential criminal liability for corporate officers.",
+      "portal_or_filing": "All in-scope controllers and processors must register with the ODPC and obtain a 2-year certificate (tiered fees from ZMW 666.80 to ZMW 4,000 plus application fee), with a 14-day statutory issuance window. Foreign applicants must supply local representative physical address and contact details on Form I. Operating without an active ODPC certificate is an enforceable statutory offense.",
+      "cross_border_transfers": "Section 70(1) mandates that personal and sensitive personal data be stored and processed on servers physically located within Zambia unless exempted by a Ministerial Statutory Instrument or transferred under strict Section 71 adequacy/explicit-consent rules. Section 49 enforces a tight 24-hour breach notification clock to the ODPC (plus notice to subjects as soon as practicable). Section 48 requires both controllers and processors to designate a DPO.",
+      "dpo_requirement": "Mandatory — see statutory details and breach window (24 hours to ODPC (Section 49)).",
+      "status_2026": "ODPC actively enforcing registration, 24h breach notice & Sec. 70 server localization; 16% VAT.",
+      "self_serve_providers": "None today. European GDPR Art. 27 platforms (Prighter, DataRep, EDPO) do not cover this market; local counsel only, or join Porterly's prelaunch waitlist.",
+      "guide_url": "https://porterly.ai/guides/zambia-odpc-registration-foreign-saas/",
+      "atlas_url": "https://porterly.ai/atlas/#ZM",
+      "waitlist_url": "https://porterly.ai/zambia/#join",
+      "regbench_url": "https://regbench.dev/countries/zm/",
+      "primary_sources": [
+        "https://www.dataprotection.gov.zm",
+        "https://www.zra.org.zm",
+        "https://www.dlapiperdataprotection.com/index.html?t=law&c=ZM"
       ]
     }
   ]
